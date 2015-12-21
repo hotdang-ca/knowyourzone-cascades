@@ -38,6 +38,7 @@ config_pri_assets {
     OTHER_FILES += \
         $$quote($$BASEDIR/assets/background.png) \
         $$quote($$BASEDIR/assets/city_bg.png) \
+        $$quote($$BASEDIR/assets/ic_info.png) \
         $$quote($$BASEDIR/assets/ic_refresh.png) \
         $$quote($$BASEDIR/assets/ic_share.png) \
         $$quote($$BASEDIR/assets/icon_locate.png) \
